@@ -69,7 +69,7 @@
 
         <!-- Short Bio -->
          <!-- I really should set my age to auto-increment but I ain't hardcoding my birthday into this and fuck running a backend for this thing -->
-        <p>26M 🇦🇺 GMT+11 | Nargacuga | I program and do radio nerd stuff</p>
+        <p><span id="age">420</span>M 🇦🇺 GMT+11 | Nargacuga | I program and do radio nerd stuff</p>
 
         <!--
 
@@ -124,7 +124,9 @@
       </div>
     </div>
   </div>
-
+  <script>
+	document.getElementById("age").textContent = now.getYear() - 99 - (now.getMonth() <= 4) + (now.getMonth() == 4 ? "ish" : "");
+  </script>
   <!-- End Document
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
 </body>
