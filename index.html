@@ -125,6 +125,7 @@
     </div>
   </div>
   <script>
+	let now = new Date();
 	document.getElementById("age").textContent = now.getYear() - 99 - (now.getMonth() <= 4) + (now.getMonth() == 4 ? "ish" : "");
   </script>
   <!-- End Document
