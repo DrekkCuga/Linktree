@@ -1,0 +1,5 @@
+#!/bin/bash
+CONFIG_URL=https://nargacu.ga/install/arch_config/config.json
+CREDS_URL=https://nargacu.ga/install/arch_config/creds.json
+
+command archinstall --config "$CONFIG_URL" --creds "$CREDS_URL"
