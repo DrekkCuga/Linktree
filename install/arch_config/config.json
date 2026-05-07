@@ -157,7 +157,10 @@
         "plasma-pa",
         "sof-firmware",
         "lib32-nvidia-utils",
-        "spectacle"
+        "spectacle",
+		"kscreen",
+		"less",
+		"python-pipx"
     ],
     "parallel_downloads": 0,
     "profile_config": {
